@@ -17,10 +17,9 @@
 %   - Figure replicating Figure 4B
 %   - Statistical results 
 %
-% AUTHOR: Shruti Kinger <shrutik@iiitd.ac.in>
 % DATE: 27 April 2026
-% MANUSCRIPT: Resting-state functional connectivity correlates of emotional 
-% memory control under cognitive load in subclinical anxiety
+% MANUSCRIPT: Kinger, S., & Chakrabarty, M. (2026). Resting-state functional connectivity correlates of emotional memory control under cognitive load in subclinical anxiety. Neuropsychologia, 109469.
+% (https://doi.org/10.1016/j.neuropsychologia.2026.109469)
 % -------------------------------------------------------------------------
 
 clearvars;
