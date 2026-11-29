@@ -41,6 +41,8 @@ To generate the figures and reproduce the analyses:
 
 ***Add the function error_ellipse to the path for generation of confidence ellipses for Figure 4,5,6,7
 
+4- Usage and Attribution: This dataset is shared openly for reuse in research. If this data and codes contribute to your work, please cite the accompanying paper: Kinger, S., & Chakrabarty, M. (2026). Resting-state functional connectivity correlates of emotional memory control under cognitive load in subclinical anxiety. Neuropsychologia, 109469. https://doi.org/10.1016/j.neuropsychologia.2026.109469
+
 Notes
 For any questions regarding data organization or code execution, please
 contact Shruti Kinger <shrutik@iiitd.ac.in>.
