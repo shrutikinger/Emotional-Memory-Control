@@ -9,7 +9,7 @@
 % REQUIREMENTS:
 %   - MATLAB (R2021a or later)
 %   - Statistics and Machine Learning Toolbox 
-%   - Data file: 'FigureS4.mat' in present working directory 
+%   - Data file: 'FigureS5.mat' in present working directory 
 %
 %
 % OUTPUT:
