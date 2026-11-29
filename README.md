@@ -43,5 +43,5 @@ To generate the figures and reproduce the analyses:
 
 Notes
 For any questions regarding data organization or code execution, please
-refer to the corresponding author of the manuscript.
+contact Shruti Kinger <shrutik@iiitd.ac.in>.
 
